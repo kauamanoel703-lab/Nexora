@@ -1,0 +1,16 @@
+docs(docs): adiciona os modelos de issue e de PR
+
+Cria os modelos Tarefa e Bug com as seções de §12.8, tira a issue em
+branco do seletor de quem não tem escrita e cria o modelo de PR com a
+checklist da DoD (§16).
+
+Os modelos põem as seções de §12.8 na frente de quem abre issue ou PR
+pelo site. O gh pr create não usa o modelo quando recebe o corpo
+pronto, então a IA continua escrevendo as mesmas seções no
+--body-file.
+
+Fica para depois: a conferência automática do título e do corpo do PR
+pelo job convencoes (entrega 0.8).
+
+Refs: #2
+Co-authored-by: Claude <noreply@anthropic.com>

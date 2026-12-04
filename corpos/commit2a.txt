@@ -1,0 +1,17 @@
+docs(docs): adiciona o CONTRIBUTING com o fluxo de entrega
+
+Leva para o CONTRIBUTING.md o fluxo de §1.6 e os formatos de §12.8
+do prompt mestre: preparação do clone, issue, branch, commits, PR,
+merge por squash e o que nunca fazer. O README passa a apontar para
+o guia.
+
+O fluxo só existia no prompt mestre, que é longo, e o CONTRIBUTING é
+onde o GitHub e quem chega ao repositório procuram como contribuir.
+Em caso de conflito, o guia manda seguir o prompt mestre, para não
+haver duas fontes de verdade.
+
+Fica para depois: o job convencoes, que confere título e corpo do PR
+(entrega 0.8), e o SECURITY.md (entrega 0.2).
+
+Refs: #2
+Co-authored-by: Claude <noreply@anthropic.com>

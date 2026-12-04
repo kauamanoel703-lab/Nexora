@@ -1,0 +1,11 @@
+chore(infra): adiciona a licença Apache-2.0
+
+Coloca na raiz o texto oficial da Apache License 2.0, sem alterações,
+e um NOTICE com o nome do projeto e o copyright, como decidido na D13.
+O README ganha a seção Licença, que aponta para os dois arquivos.
+
+Fica para depois: cabeçalho de licença nos arquivos de código, quando
+houver código.
+
+Refs: #1
+Co-authored-by: Claude <noreply@anthropic.com>

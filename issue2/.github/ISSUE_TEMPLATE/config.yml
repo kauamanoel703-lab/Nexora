@@ -1,0 +1,3 @@
+# Quem não tem escrita no repositório só vê os modelos (§12.8). Quem tem
+# escrita ainda vê a issue em branco, marcada como "Maintainers only".
+blank_issues_enabled: false
